@@ -4,7 +4,7 @@ Welcome to the Fire for HTML5 documentation!
 1. Installing
 2. Site-Wide Configuration
 3. Create Controllers
-4. Create Views & Routes
+4. [Create Views & Routes](https://github.com/blazed-space/fire/wiki/Create-Views-&-Routes)
 5. Advanced Routing
 
 ## Installing
