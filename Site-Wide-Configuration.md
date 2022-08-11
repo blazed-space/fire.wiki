@@ -1,5 +1,5 @@
 # Get Started
-Now that you have installed Fire for HTML5, its time to setup your site. Copy the contents of "assets/js/site.blz.js" to your javascript folder, or you can build one from scratch, following the guide below.
+Now that you have installed Fire for HTML5, its time to setup your site. Copy the contents of "[assets/js/site.blz.js](https://github.com/blazed-space/fire/blob/main/assets/js/site.blz.js)" to your javascript folder, or you can build one from scratch, following the guide below.
 
 ## Building site.blz.js From Scratch
 1. Create the "siteConfig" variable. This variable will hold all your global site configuration.
